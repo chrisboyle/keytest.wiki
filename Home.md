@@ -1,0 +1,1 @@
+You can find a pre-compiled `KeyTest.apk` file at https://github.com/chrisboyle/keytest/downloads
